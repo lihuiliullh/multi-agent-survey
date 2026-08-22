@@ -1,4 +1,4 @@
-# 🤖 Awesome LLM-based Multi-Agent Systems
+# 🤖 A Comprehensive Survey of LLM-based Multi-Agent Systems
 
 A curated, actively-maintained reading list of **58 papers** on large language model (LLM) based multi-agent systems — frameworks, coordination mechanisms, evaluation benchmarks, and applications — organized by theme with one-line takes and links to fuller notes.
 
@@ -168,7 +168,7 @@ If this list is useful in your own work, you can cite the repository:
 
 ```bibtex
 @misc{liu2026multiagentsurvey,
-  title        = {Awesome LLM-based Multi-Agent Systems},
+  title        = {A Comprehensive Survey of LLM-based Multi-Agent Systems},
   author       = {Liu, Lihui},
   year         = {2026},
   howpublished = {\url{https://github.com/lihuiliullh/multi-agent-survey}}
