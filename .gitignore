@@ -1,0 +1,14 @@
+# Downloaded paper PDFs: excluded from the public repo (size + redistribution rights).
+# Kept locally for research use; references.bib + wiki/papers/*.md link to the public source instead.
+/papers/
+
+# LaTeX build artifacts from the companion literature review (not part of this list's scope)
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
