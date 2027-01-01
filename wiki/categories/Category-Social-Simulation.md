@@ -9,6 +9,7 @@ Agents whose purpose is believable or scientifically useful simulation of human/
 | [[../papers/mou2024society]] | Survey taxonomy: individual → scenario → society simulation granularity |
 | [[../papers/altera2024projectsid]] | 10–1000+ agents; PIANO architecture; emergent roles, rules, culture |
 | [[../papers/piao2025agentsociety]] | 10,000+ agents, ~5M interactions; built for policy/social-science experiments |
+| [[../papers/wang2025personaevolve]] | LLM optimizer rewrites agent personas until the crowd's collective behavior matches expert expectations; tested on an active shooter scenario |
 
 ## Cross-cutting thread
 By [[../papers/mou2024society]]'s own taxonomy, [[../papers/park2023generative]] sits at the individual/scenario boundary, while [[../papers/altera2024projectsid]] and [[../papers/piao2025agentsociety]] are squarely society-level — and both postdate the survey by only months, illustrating how fast this specific sub-field is moving even relative to the rest of the corpus.
