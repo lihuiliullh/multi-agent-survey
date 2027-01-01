@@ -109,6 +109,7 @@ Agents whose purpose is believable or scientifically useful simulation of human/
 | 2024 | **From Individual to Society: A Survey on Social Simulation Driven by Large Language Model-based Agents** | Mou et al. | Survey taxonomy: individual → scenario → society simulation granularity | [paper](https://arxiv.org/abs/2412.03563) · [notes](wiki/papers/mou2024society.md) |
 | 2024 | **Project Sid: Many-agent Simulations Toward AI Civilization** | Altera.AL et al. | 10–1000+ agents; PIANO architecture; emergent roles, rules, culture | [paper](https://arxiv.org/abs/2411.00114) · [notes](wiki/papers/altera2024projectsid.md) |
 | 2025 | **AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society** | Piao et al. | 10,000+ agents, ~5M interactions; built for policy/social-science experiments | [paper](https://arxiv.org/abs/2502.08691) · [notes](wiki/papers/piao2025agentsociety.md) |
+| 2025 | **Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations** | Wang et al. | LLM optimizer rewrites agent personas until the crowd's collective behavior matches expert expectations; tested on an active shooter scenario | [paper](https://arxiv.org/abs/2509.16457) · [notes](wiki/papers/wang2025personaevolve.md) |
 
 ### 🛡️ Safety & Security
 
